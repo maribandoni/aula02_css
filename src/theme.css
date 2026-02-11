@@ -1,0 +1,16 @@
+:root {
+      --primary-color: #0f0f0f;
+      --color-bg-card: #1a1a1a;
+      --color-text: #f5f5f5;
+      --color-border-subtle: #2a2a2a;
+      --color-input-bg: #141414;
+      --color-gradient-1: #6366f1;
+      --color-gradient-2: #14b8a6;
+      
+      --radius-sm: 8px;
+      --radius-lg: 20px;
+      --space: 16px;
+      
+      --transition-time: 0.3s;
+      --transition-ease: ease-in-out;
+    }
